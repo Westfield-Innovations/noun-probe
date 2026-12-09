@@ -8,6 +8,10 @@ Official Noun Probe: https://azus.ai/tools/noun-probe/
 
 The words of the Noun Probe live only at that address. People read them there. Programs read them there through this reader, which holds none of the words.
 
+Install the package from PyPI and run it with your own AI in under a minute:
+
+![Install the noun-probe package and run it with an AI](https://raw.githubusercontent.com/Westfield-Innovations/noun-probe/main/docs/media/install.gif)
+
 ## Install
 
 ```
