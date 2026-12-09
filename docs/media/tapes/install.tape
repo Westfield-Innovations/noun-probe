@@ -54,11 +54,13 @@ Type `report = noun_probe.run(document=text, mode="AUDIT",`
 Enter
 Type `    boundary="plain release notes", ask=my_ai)`
 Enter
-Type `lines = report.splitlines()`
+Type `credit = [l.strip() for l in report.splitlines()[-4:]]`
 Enter
-Type `print("Mode: AUDIT, report lines:", len(lines))`
+Type `lines = [l.replace("**", "").strip() for l in report.splitlines()]`
 Enter
-Type `print(*lines[-4:], sep="\n")`
+Type `body = [l for l in lines if l and l not in credit and l.strip("-─# ")]`
+Enter
+Type `print(*body[-6:], "", *credit, sep="\n")`
 Enter
 Type "EOF"
 Enter
@@ -70,4 +72,4 @@ Sleep 500ms
 Hide
 Wait+Screen@120s /Edition used/
 Show
-Sleep 4s
+Sleep 6s
