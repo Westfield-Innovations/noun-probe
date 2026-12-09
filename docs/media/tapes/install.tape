@@ -18,7 +18,11 @@ Type "# Install from PyPI"
 Enter
 Type "pip install -q noun-probe"
 Enter
-Sleep 8s
+Sleep 500ms
+Hide
+Wait+Line@120s /\$ ?$/
+Show
+Sleep 500ms
 Type "# Run it with an AI you already use"
 Enter
 Type "cat > demo.py <<'EOF'"
@@ -62,5 +66,8 @@ Set TypingSpeed 35ms
 Sleep 1s
 Type "python demo.py"
 Enter
-Wait+Screen@90s /Edition used/
+Sleep 500ms
+Hide
+Wait+Screen@120s /Edition used/
+Show
 Sleep 4s
